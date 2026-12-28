@@ -470,6 +470,14 @@ footer{border-top:1px solid var(--line);margin-top:84px;padding:38px 0;backgroun
   *,*::before,*::after{animation:none !important;transition:none !important}
   .reveal{opacity:1;transform:none}
 }
+canvas, #renderCanvas { touch-action: pan-y !important; }
+@media (max-width: 768px) {
+  .hero-canvas-wrap, .hero-3d, #scene-wrap, .canvas-box, .pole-stage, .hero__visual, .hero__canvas { height: 280px !important; max-height: 280px !important; }
+  table { width: 100% !important; table-layout: fixed !important; font-size: 13px !important; }
+  table th, table td { padding: 8px 6px !important; word-wrap: break-word !important; }
+  table th:first-child, table td:first-child { width: 28px !important; }
+  table th:last-child, table td:last-child { width: 72px !important; text-align: right !important; white-space: nowrap !important; }
+}   
 </style>
 </head>
 <body>
